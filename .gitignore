@@ -84,3 +84,4 @@ ex14/ft_create_elem.c
 ex15/ft_create_elem.c
 ex17/ft_create_elem.c
 **/ft_list_push_strs.c
+*.pdf
